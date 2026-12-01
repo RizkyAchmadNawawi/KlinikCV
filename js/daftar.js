@@ -1,6 +1,6 @@
 "use strict";
 
-(function() {
+const DaftarPage = (function() {
   const KUNCI_PENYIMPANAN = "klinikcv_daftar_antrean";
 
   window.addEventListener("load", init);
@@ -263,4 +263,9 @@
       semuaInput[i].classList.remove("is-valid", "is-invalid");
     }
   }
+  return {
+    init: init
+  };
 })();
+
+window.addEventListener("load", DaftarPage.init);

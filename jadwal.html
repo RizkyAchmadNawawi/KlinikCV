@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Mentor HR - KlinikCV</title>
+  <link rel="icon" href="assets/img/logo-klinikcv.jpg" type="image/jpeg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-klinik">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+          <img src="assets/img/logo-klinikcv.jpg" alt="Logo KlinikCV" class="logo-navbar bg-white rounded p-1 me-2">
+          <span>KlinikCV</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navUtama" aria-controls="navUtama" aria-expanded="false" aria-label="Buka navigasi">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navUtama">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="layanan.html">Layanan</a></li>
+            <li class="nav-item"><a class="nav-link" href="alur.html">Syarat &amp; Alur</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="jadwal.html">Jadwal Mentor</a></li>
+            <li class="nav-item"><a class="nav-link" href="daftar.html">Pendaftaran</a></li>
+            <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang &amp; Mitra</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="mb-4">
+        <h1 class="fw-bold">Jadwal Relawan Mentor HR</h1>
+        <p class="text-muted">Pilih hari sesi yang sesuai dengan waktumu, lalu tandai slot mentor untuk melihat ringkasan jadwal.</p>
+      </div>
+
+      <div class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter hari konsultasi">
+        <button type="button" class="btn btn-outline-secondary btn-filter-hari aktif" data-hari="semua">Semua Hari</button>
+        <button type="button" class="btn btn-outline-secondary btn-filter-hari" data-hari="senin-rabu">Senin &amp; Rabu</button>
+        <button type="button" class="btn btn-outline-secondary btn-filter-hari" data-hari="kamis">Kamis</button>
+        <button type="button" class="btn btn-outline-secondary btn-filter-hari" data-hari="sabtu">Sabtu</button>
+      </div>
+
+      <div class="alert alert-info d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2" role="status">
+        <span id="status-jadwal">Belum ada slot jadwal yang ditandai. Klik tombol "Tandai Slot" pada tabel di bawah.</span>
+        <a href="daftar.html" class="btn btn-utama btn-sm">Lanjut Isi Formulir</a>
+      </div>
+
+      <div class="table-responsive shadow-sm rounded">
+        <table class="table table-hover align-middle mb-0">
+          <thead class="table-light">
+            <tr>
+              <th scope="col">Nama Mentor</th>
+              <th scope="col">Bidang Keahlian</th>
+              <th scope="col">Hari &amp; Jam</th>
+              <th scope="col">Sisa Kuota</th>
+              <th scope="col">Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="baris-jadwal" data-hari="senin-rabu">
+              <td class="fw-semibold">Dina Kurniawati, S.Psi.</td>
+              <td>Administrasi Perkantoran &amp; Keuangan</td>
+              <td>Senin, 19.00 &ndash; 20.30 WIB</td>
+              <td><span class="badge bg-success">3 Slot</span></td>
+              <td><button type="button" class="btn btn-outline-primary btn-sm btn-pilih-slot">Tandai Slot</button></td>
+            </tr>
+            <tr class="baris-jadwal" data-hari="senin-rabu">
+              <td class="fw-semibold">Bagus Pratama, S.Kom.</td>
+              <td>Teknologi Informasi &amp; Sistem Informasi</td>
+              <td>Rabu, 19.30 &ndash; 21.00 WIB</td>
+              <td><span class="badge bg-success">2 Slot</span></td>
+              <td><button type="button" class="btn btn-outline-primary btn-sm btn-pilih-slot">Tandai Slot</button></td>
+            </tr>
+            <tr class="baris-jadwal" data-hari="kamis">
+              <td class="fw-semibold">Siti Rahmawati, S.E.</td>
+              <td>Ritel, Layanan Pelanggan &amp; UMKM</td>
+              <td>Kamis, 16.00 &ndash; 17.30 WIB</td>
+              <td><span class="badge bg-warning text-dark">1 Slot</span></td>
+              <td><button type="button" class="btn btn-outline-primary btn-sm btn-pilih-slot">Tandai Slot</button></td>
+            </tr>
+            <tr class="baris-jadwal" data-hari="sabtu">
+              <td class="fw-semibold">Hendra Wijaya, M.M.</td>
+              <td>Simulasi Wawancara Lintas Bidang</td>
+              <td>Sabtu, 10.00 &ndash; 12.00 WIB</td>
+              <td><span class="badge bg-success">4 Slot</span></td>
+              <td><button type="button" class="btn btn-outline-primary btn-sm btn-pilih-slot">Tandai Slot</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-klinik py-4 mt-auto">
+    <div class="container">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-6">
+          <p class="mb-0 fw-semibold">KlinikCV &mdash; Pendampingan Karier Gratis Berbasis Kemitraan Relawan</p>
+        </div>
+        <div class="col-md-6 text-md-end small">
+          <a href="layanan.html" class="me-3">Layanan</a>
+          <a href="alur.html" class="me-3">Alur</a>
+          <a href="jadwal.html" class="me-3">Jadwal</a>
+          <a href="daftar.html" class="me-3">Daftar</a>
+          <a href="tentang.html">Tentang Kami</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/jadwal.js"></script>
+</body>
+</html>
